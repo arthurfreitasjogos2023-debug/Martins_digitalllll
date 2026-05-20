@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Martins Cursos</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+body{
+background:#000;
+color:white;
+overflow-x:hidden;
+}
+.bg{
+position:fixed;
+inset:0;
+background:radial-gradient(circle at center,#00ff5520,#000 60%);
+z-index:-1;
+}
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:#050505;
+border-bottom:1px solid #00ff55;
+position:sticky;
+top:0;
+backdrop-filter:blur(10px);
+z-index:10;
+}
+.logo{
+font-size:26px;
+font-weight:900;
+}
+.insta{
+padding:14px 28px;
+border:2px solid #00ff55;
+border-radius:40px;
+color:white;
+text-decoration:none;
+font-weight:800;
+box-shadow:0 0 20px #00ff5550;
+}
+.hero{
+padding:60px 20px 20px;
+text-align:center;
+}
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+text-shadow:0 0 20px #00ff55;
+}
+.hero p{
+font-size:22px;
+opacity:.8;
+}
+.grid{
+padding:30px 20px 80px;
+display:flex;
+flex-direction:column;
+gap:40px;
+max-width:900px;
+margin:auto;
+}
+.card{
+background:#050505;
+border:1px solid #00ff55;
+border-radius:35px;
+overflow:hidden;
+box-shadow:0 0 30px #00ff5525;
+}
+.card img{
+width:100%;
+display:block;
+}
+.content{
+padding:30px;
+}
+.content h2{
+font-size:48px;
+margin-bottom:15px;
+}
+.content p{
+font-size:22px;
+opacity:.75;
+margin-bottom:30px;
+}
+.btn{
+display:block;
+background:#00ff2f;
+padding:22px;
+border-radius:22px;
+text-align:center;
+font-size:32px;
+font-weight:900;
+color:black;
+text-decoration:none;
+box-shadow:0 0 30px #00ff55;
+}
+@media(max-width:700px){
+.hero h1{
+font-size:34px;
+}
+.content h2{
+font-size:28px;
+}
+.content p{
+font-size:18px;
+}
+.btn{
+font-size:24px;
+}
+}
+</style>
+</head>
+<body>
+
+<div class="bg"></div>
+
+<header>
+<div class="logo">Martins Cursos</div>
+<a class="insta" href="https://instagram.com/martinsz.oficial" target="_blank">Instagram</a>
+</header>
+
+<section class="hero">
+<h1>Sua experiência com o mundo digital elevada a outro nível.</h1>
+<p>Escolha o curso e clique em ver mais...</p>
+</section>
+
+<div class="grid">
+
+<div class="card">
+<img src="curso_ggmax.png">
+<div class="content">
+<h2>Curso GGMAX</h2>
+<p>Aprenda estratégias para vender na GGMAX.</p>
+<a class="btn" href="#">VER MAIS...</a>
+</div>
+</div>
+
+<div class="card">
+<img src="curso_pix.png">
+<div class="content">
+<h2>Curso venda no seu próprio PIX</h2>
+<p>Aprenda a vender recebendo direto no seu PIX.</p>
+<a class="btn" href="#">VER MAIS...</a>
+</div>
+</div>
+
+<div class="card">
+<img src="primeira_venda.png">
+<div class="content">
+<h2>Curso primeira venda em 24 horas</h2>
+<p>Passo a passo para buscar sua primeira venda.</p>
+<a class="btn" href="#">VER MAIS...</a>
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
